@@ -1,1 +1,1 @@
-- [Spezial Einheiten Modus](Spezial Einheiten Modus)
+- [Spezial Einheiten Modus](Spezial_Einheiten_Modus)
